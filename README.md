@@ -1,37 +1,39 @@
-# Backend Developer focused on secure, well-documented APIs
+<div align="center">
 
-I study Java Systems Development (graduating **June 2027**) and work mainly with **Java and Spring Boot**.
+# Backend Developer · Java & Spring Boot
 
-> **Looking for an LIA / internship, December 2026 – May 2027.**
-> [LinkedIn](https://www.linkedin.com/in/abbas-mirhazar-205424382/) · [Portfolio](https://abbas-portfolio-6y4.pages.dev/)
+Java Systems Development student · Graduating June 2027
 
-## How I Build APIs
+**Open to LIA / internship: December 2026 – May 2027**
 
-- **Contract-first:** I design and document API contracts with OpenAPI.
-- **Predictable:** Resource-oriented endpoints, versioning, input validation and consistent error handling.
-- **Secure:** Authentication and role-based authorization with Spring Security.
-- **Verified:** Automated tests and CI pipelines.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abbas-mirhazar-205424382/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-333333?style=for-the-badge)](https://abbas-portfolio-6y4.pages.dev/)
 
-## Case Study: [Restaurant API](https://github.com/abmi55/Restaurant-api)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-A reservation API built around real booking workflows. Guests make and view their own reservations. Staff confirm, seat and cancel bookings. Administrators manage restaurants.
+</div>
 
-| Concern | Solution |
+---
+
+## Featured Projects
+
+| Project | Highlights | Stack |
+|---|---|---|
+| **[Restaurant API](https://github.com/abmi55/Restaurant-api)**<br>Reservation REST API | Auth0 with role-based access, concurrency-safe capacity checks, HATEOAS, ETags, OpenAPI, CI | Java 25, Spring Boot 4.1, PostgreSQL, Docker |
+| **[Car Market](https://github.com/abmi55/carmarket-fullstack-jwt)**<br>Full-stack marketplace | JWT with role-based access, search and filtering, image handling, admin features, CI | Java 21, Spring Boot, React, MySQL, Docker |
+
+## Toolbox
+
+| Area | Technologies |
 |---|---|
-| Access control | Auth0 authentication with role-based authorization |
-| Overbooking | Concurrency-safe capacity checks |
-| API usability | HATEOAS links and Swagger/OpenAPI documentation |
-| HTTP semantics | ETags and request validation |
-| Delivery | Automated tests, GitHub Actions CI, Docker deployment configuration |
-
-**Stack:** Java 25, Spring Boot 4.1, Spring Data JPA, PostgreSQL
-
-## Also: [Car Market](https://github.com/abmi55/carmarket-fullstack-jwt)
-
-Full-stack marketplace with JWT authentication, role-based access control, search and filtering, image handling and admin features. Built with Java 21, Spring Boot, React, MySQL and Docker.
-
-## Technologies
-
-- **Core:** Java · Spring Boot · Spring Security · Spring Data JPA · PostgreSQL · MySQL
-- **Quality and delivery:** JUnit 5 · Mockito · Testcontainers · Docker · GitHub Actions · Maven
-- **Also:** Hibernate · WebSocket · React · Node.js
+| Backend | Java, Spring Boot, Spring Security, REST, WebSocket |
+| API | OpenAPI, Swagger UI |
+| Data | PostgreSQL, MySQL, JPA, Hibernate |
+| Testing | JUnit 5, Mockito, Testcontainers |
+| DevOps | Docker, GitHub Actions, Maven, Git |
+| Frontend | React, Node.js |
