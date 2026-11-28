@@ -31,7 +31,7 @@ Java Systems Development student · Graduating June 2027
 
 | Area | Technologies |
 |---|---|
-| Backend | Java, Spring Boot, Spring Security, REST, WebSocket |
+| Backend | Java, Spring Boot, Spring Security, REST |
 | API | OpenAPI, Swagger UI |
 | Data | PostgreSQL, MySQL, JPA, Hibernate |
 | Testing | JUnit 5, Mockito, Testcontainers |
