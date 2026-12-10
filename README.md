@@ -2,12 +2,12 @@
 
 # Backend Developer · Java & Spring Boot
 
-Java Systems Development student · Graduating June 2027
+Agile Java Developer student · Graduating June 2027
 
-**Open to LIA / internship: December 2026 – May 2027**
+**Currently completing my LIA internship at [WEBBAB.se](https://webbab.se/) · December 2026 – May 2027**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abbas-mirhazar-205424382/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-333333?style=for-the-badge)](https://abbas-portfolio-6y4.pages.dev/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-333333?style=for-the-badge)](https://abbas-portfolio-6y6.pages.dev/)
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -17,6 +17,15 @@ Java Systems Development student · Graduating June 2027
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
 </div>
+
+---
+
+## Current LIA
+
+**LIA Intern · [WEBBAB.se](https://webbab.se/)**  
+*December 2026 – May 2027 · Gävle, Sweden*
+
+Currently completing my workplace-based learning (LIA) at WEBBAB, a Gävle-based web agency working with web development, e-commerce, apps and custom digital solutions. This internship gives me the opportunity to apply my software development knowledge in a professional environment and continue growing as a developer.
 
 ---
 
