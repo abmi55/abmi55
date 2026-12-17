@@ -25,7 +25,7 @@ Agile Java Developer student · Graduating June 2027
 **LIA Intern · [WEBBAB.se](https://webbab.se/)**  
 *December 2026 – May 2027 · Gävle, Sweden*
 
-Currently completing my workplace-based learning (LIA) at WEBBAB, a Gävle-based web agency working with web development, e-commerce, apps and custom digital solutions. This internship gives me the opportunity to apply my software development knowledge in a professional environment and continue growing as a developer.
+Currently completing my workplace-based learning (LIA) at WEBBAB, a based web agency working with web development, e-commerce, apps and custom digital solutions. This internship gives me the opportunity to apply my software development knowledge in a professional environment and continue growing as a developer.
 
 ---
 
